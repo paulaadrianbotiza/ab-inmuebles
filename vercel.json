@@ -1,8 +1,22 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
-  "redirects": [{ "source": "/", "destination": "/biescas", "permanent": false }],
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/biescas/",
+      "permanent": false
+    }
+  ],
   "headers": [
-    { "source": "/(.*)/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+    {
+      "source": "/(.*)/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
   ]
 }
