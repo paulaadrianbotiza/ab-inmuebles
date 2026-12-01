@@ -1,0 +1,361 @@
+{
+  "slug": "calle-malaga",
+  "dominio": "https://ab-inmuebles.vercel.app",
+  "seo": {
+    "titulo": "Piso con terraza en venta en Torrero (Zaragoza) · Adrián Botiza Inmobiliaria",
+    "descripcion": "Piso exterior en venta en la calle Málaga, Torrero (Zaragoza): 52 m², 2 dormitorios, 1 baño y terraza con vistas despejadas a Los Pinares. 126.000 €. Para reformar a tu gusto.",
+    "ogTitulo": "Piso con terraza sobre Los Pinares · Torrero, Zaragoza",
+    "ogDescripcion": "52 m² · 2 dormitorios · 1 baño · Terraza · 126.000 €"
+  },
+  "formEmail": "paula@adrianbotiza.es",
+  "ref": "V-011-007",
+  "etiqueta": "En venta · Torrero, Zaragoza",
+  "titular1": "Tu terraza",
+  "titular2": "sobre Los Pinares.",
+  "entradilla": "Piso exterior de dos dormitorios en Torrero, luminoso y con vistas despejadas, para reformarlo a tu gusto.",
+  "resumen": "52 m² · 2 dormitorios · 1 baño · Terraza · 126.000 €",
+  "precio": "126.000 €",
+  "precioNum": 126000,
+  "m2Num": 52,
+  "precioNota": "2.423 €/m² · Ref. V-011-007 · En exclusiva",
+  "cifras": [
+    {
+      "label": "Superficie",
+      "valor": "52",
+      "unidad": "m²"
+    },
+    {
+      "label": "Dormitorios",
+      "valor": "2",
+      "unidad": ""
+    },
+    {
+      "label": "Baños",
+      "valor": "1",
+      "unidad": ""
+    },
+    {
+      "label": "Planta",
+      "valor": "4ª",
+      "unidad": "exterior"
+    }
+  ],
+  "frase": "Un cuarto piso exterior en Torrero, con terraza propia y vistas despejadas hacia Los Pinares, listo para que lo hagas a tu medida.",
+  "portada": {
+    "src": "vistas-pinares.jpg",
+    "label": "Vistas a Los Pinares",
+    "alt": "Vistas despejadas desde el piso hacia el pinar de Los Pinares"
+  },
+  "estancias": [
+    {
+      "titulo": "La terraza",
+      "texto": "Su gran atractivo: una terraza que rodea la vivienda, para el café de la mañana, las plantas o las tardes de verano, con vistas despejadas hacia Los Pinares.",
+      "tags": [
+        "Terraza",
+        "Vistas despejadas",
+        "Orientación oeste"
+      ],
+      "foto": {
+        "src": "terraza.jpg",
+        "label": "Terraza",
+        "alt": "Terraza amplia con suelo de baldosa rojiza"
+      }
+    },
+    {
+      "titulo": "Salón-comedor con luz",
+      "texto": "Exterior y orientado al oeste, recibe la luz de la tarde, con Los Pinares asomando por la ventana. Sitio para el sofá y una mesa de comedor.",
+      "tags": [
+        "Exterior",
+        "Luminoso",
+        "Vistas al pinar"
+      ],
+      "foto": {
+        "src": "salon.jpg",
+        "label": "Salón-comedor",
+        "alt": "Salón-comedor luminoso con mesa redonda y ventana al pinar"
+      }
+    },
+    {
+      "titulo": "Dos dormitorios",
+      "texto": "Un dormitorio principal de matrimonio y un segundo dormitorio, los dos con ventana al verde de Los Pinares. Baño completo con ducha.",
+      "tags": [
+        "2 dormitorios",
+        "Vistas al pinar",
+        "Baño con ducha"
+      ],
+      "foto": {
+        "src": "dorm-principal.jpg",
+        "label": "Dormitorio principal",
+        "alt": "Dormitorio principal con cama de matrimonio y ventana al pinar"
+      }
+    },
+    {
+      "titulo": "Hazlo tuyo",
+      "texto": "Cocina independiente y equipada, con rincón para desayunar junto a la ventana. El piso está para reformar: la ocasión de dejarlo a tu gusto, para vivir o para invertir.",
+      "tags": [
+        "Cocina independiente",
+        "Para reformar",
+        "Vivir o invertir"
+      ],
+      "foto": {
+        "src": "cocina.jpg",
+        "label": "Cocina",
+        "alt": "Cocina blanca con lavadora y mesa alta junto a la ventana"
+      }
+    }
+  ],
+  "galeriaTitulo": "Rincón a rincón.",
+  "fotos": [
+    {
+      "src": "vistas-pinares.jpg",
+      "label": "Vistas a Los Pinares",
+      "alt": "Vistas despejadas al pinar"
+    },
+    {
+      "src": "terraza.jpg",
+      "label": "Terraza",
+      "alt": "Terraza amplia"
+    },
+    {
+      "src": "terraza-2.jpg",
+      "label": "Terraza",
+      "alt": "Tramo de terraza junto a la fachada de ladrillo"
+    },
+    {
+      "src": "terraza-3.jpg",
+      "label": "Terraza",
+      "alt": "Terraza con barandilla y vistas al barrio"
+    },
+    {
+      "src": "terraza-4.jpg",
+      "label": "Terraza",
+      "alt": "Esquina de la terraza"
+    },
+    {
+      "src": "salon.jpg",
+      "label": "Salón-comedor",
+      "alt": "Salón-comedor con ventana al pinar"
+    },
+    {
+      "src": "salon-2.jpg",
+      "label": "Salón-comedor",
+      "alt": "Salón con sofá, mesa de comedor y ventana"
+    },
+    {
+      "src": "salon-sofa.jpg",
+      "label": "Salón-comedor",
+      "alt": "Rincón del sofá"
+    },
+    {
+      "src": "salon-3.jpg",
+      "label": "Salón-comedor",
+      "alt": "Salón-comedor con sofá y mesa redonda"
+    },
+    {
+      "src": "vistas-salon.jpg",
+      "label": "Vistas desde el salón",
+      "alt": "Vistas al pinar desde la ventana del salón"
+    },
+    {
+      "src": "comedor-detalle.jpg",
+      "label": "Salón-comedor",
+      "alt": "Detalle de la mesa del comedor"
+    },
+    {
+      "src": "comedor.jpg",
+      "label": "Salón-comedor",
+      "alt": "Mesa de comedor con el salón al fondo"
+    },
+    {
+      "src": "cocina.jpg",
+      "label": "Cocina",
+      "alt": "Cocina independiente equipada"
+    },
+    {
+      "src": "cocina-desayuno.jpg",
+      "label": "Cocina",
+      "alt": "Rincón de desayuno junto a la ventana"
+    },
+    {
+      "src": "cocina-2.jpg",
+      "label": "Cocina",
+      "alt": "Cocina con frigorífico y lavadora"
+    },
+    {
+      "src": "dorm-principal.jpg",
+      "label": "Dormitorio principal",
+      "alt": "Dormitorio principal con ventana al pinar"
+    },
+    {
+      "src": "dorm-principal-2.jpg",
+      "label": "Dormitorio principal",
+      "alt": "Mesilla y cabecero junto a la ventana"
+    },
+    {
+      "src": "dorm-principal-3.jpg",
+      "label": "Dormitorio principal",
+      "alt": "Dormitorio principal con cama de matrimonio"
+    },
+    {
+      "src": "dorm-principal-4.jpg",
+      "label": "Dormitorio principal",
+      "alt": "Dormitorio principal hacia la puerta"
+    },
+    {
+      "src": "dorm-principal-5.jpg",
+      "label": "Dormitorio principal",
+      "alt": "Dormitorio principal con cómoda"
+    },
+    {
+      "src": "dorm-2.jpg",
+      "label": "Segundo dormitorio",
+      "alt": "Segundo dormitorio con vistas al pinar"
+    },
+    {
+      "src": "dorm-2b.jpg",
+      "label": "Segundo dormitorio",
+      "alt": "Segundo dormitorio con cama individual"
+    },
+    {
+      "src": "bano.jpg",
+      "label": "Baño",
+      "alt": "Baño con lavabo y ducha"
+    },
+    {
+      "src": "bano-2.jpg",
+      "label": "Baño",
+      "alt": "Baño con azulejo crema"
+    },
+    {
+      "src": "barrio.jpg",
+      "label": "Vistas al barrio",
+      "alt": "Tejados de Torrero con el pinar al fondo"
+    }
+  ],
+  "tour": {
+    "etiqueta": "VÍDEO Y TOUR VIRTUAL 3D",
+    "titulo": "Recórrelo antes de venir.",
+    "texto": "Un paseo en vídeo por el piso y, si quieres verlo con calma, el tour 3D para moverte por cada estancia a tu ritmo.",
+    "video": "tour.mp4",
+    "poster": "tour-poster.jpg",
+    "tour3d": "https://my.matterport.com/show/?m=4fdU1RV7cbz"
+  },
+  "ficha": [
+    [
+      "Tipo",
+      "Piso"
+    ],
+    [
+      "Superficie construida",
+      "52 m²"
+    ],
+    [
+      "Superficie útil",
+      "39,65 m²"
+    ],
+    [
+      "Dormitorios",
+      "2"
+    ],
+    [
+      "Baños",
+      "1, con ducha"
+    ],
+    [
+      "Planta",
+      "4ª, sin ascensor"
+    ],
+    [
+      "Orientación",
+      "Oeste, exterior"
+    ],
+    [
+      "Año de construcción",
+      "1968"
+    ],
+    [
+      "Estado",
+      "Para reformar"
+    ],
+    [
+      "Cocina",
+      "Independiente, equipada"
+    ],
+    [
+      "Agua caliente",
+      "Termo eléctrico"
+    ],
+    [
+      "Calefacción",
+      "No tiene"
+    ],
+    [
+      "Exteriores",
+      "Terraza"
+    ],
+    [
+      "Garaje",
+      "No"
+    ],
+    [
+      "Comunidad",
+      "105 € / trimestre"
+    ],
+    [
+      "IBI",
+      "117 € / año"
+    ],
+    [
+      "Certificado energético",
+      "En trámite"
+    ]
+  ],
+  "zona": {
+    "titulo": "Torrero, un barrio con todo a mano.",
+    "texto": "En la calle Málaga, en una zona consolidada de Torrero, rodeada de comercios, supermercados y servicios para el día a día, y con Los Pinares a la vista.",
+    "foto": {
+      "src": "barrio.jpg",
+      "label": "Torrero",
+      "alt": "Tejados de Torrero con el pinar de Los Pinares al fondo"
+    },
+    "lugares": [
+      {
+        "nombre": "Los Pinares",
+        "tiempo": "",
+        "nota": "Zona verde a la vista desde la terraza"
+      },
+      {
+        "nombre": "Supermercados",
+        "tiempo": "",
+        "nota": "Comercios y servicios en el barrio"
+      },
+      {
+        "nombre": "Colegios",
+        "tiempo": "",
+        "nota": "En la zona"
+      },
+      {
+        "nombre": "Parques",
+        "tiempo": "",
+        "nota": "Zonas verdes cercanas"
+      },
+      {
+        "nombre": "Autobús urbano",
+        "tiempo": "",
+        "nota": "Paradas en el barrio"
+      }
+    ],
+    "nota": ""
+  },
+  "portal": {
+    "nombre": "Idealista",
+    "url": "https://www.idealista.com/inmueble/113109344/"
+  },
+  "agente": {
+    "nombre": "Adrián Botiza",
+    "telefono": "876 645 518",
+    "whatsapp": "628 907 967"
+  },
+  "mensaje": "Me interesa el piso de la calle Málaga en Torrero (Ref. V-011-007). Me gustaría visitarlo.",
+  "pie": "Certificado energético en trámite. Información orientativa, no contractual."
+}
