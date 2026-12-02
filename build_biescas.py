@@ -272,7 +272,7 @@ footer img{{height:56px;width:auto}}
 
 <header class="nav">
   <div class="nav-in">
-    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo.png" alt="Adrián Botiza Inmobiliaria" width="299" height="297"></a>
+    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo-ab.png" alt="Adrián Botiza Inmobiliaria" width="299" height="297"></a>
     <nav class="nav-links" aria-label="Secciones">
       <a href="#casa">La casa</a>
       <a href="#galeria">Fotos</a>
@@ -378,7 +378,7 @@ footer img{{height:56px;width:auto}}
     <div class="side">
       <h2 class="h2">Ven a <em>conocerla.</em></h2>
       <p class="lead">Déjanos tus datos y te llamamos para organizar la visita cuando mejor te venga.</p>
-      <div class="agent"><img src="img/logo.png" alt="" aria-hidden="true"><div><b>Adrián Botiza</b><span>Adrián Botiza Inmobiliaria</span></div></div>
+      <div class="agent"><img src="img/logo-ab.png" alt="" aria-hidden="true"><div><b>Adrián Botiza</b><span>Adrián Botiza Inmobiliaria</span></div></div>
       <div class="ghosts">
         <a class="ghost" href="tel:+34876645518">Llamar · 876 645 518</a>
         <a class="ghost" href="https://wa.me/34628907967?text={E('Hola, me interesa la casa de Biescas (Ref. ' + REF + ').')}">WhatsApp · 628 907 967</a>
@@ -407,7 +407,7 @@ footer img{{height:56px;width:auto}}
 
 <footer>
   <div class="wrap">
-    <img src="img/logo.png" alt="Adrián Botiza Inmobiliaria">
+    <img src="img/logo-ab.png" alt="Adrián Botiza Inmobiliaria">
     <span><a href="tel:+34876645518">876 645 518</a> · Ref. {REF} · Certificado energético en trámite. Información orientativa, no contractual.</span>
   </div>
 </footer>

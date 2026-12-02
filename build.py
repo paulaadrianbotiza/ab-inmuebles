@@ -146,7 +146,7 @@ def build(slug):
 
 <header class="nav">
   <div class="nav-in">
-    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo.png" alt="Adrián Botiza Inmobiliaria" width="299" height="297"></a>
+    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo-ab.png" alt="Adrián Botiza Inmobiliaria" width="299" height="297"></a>
     <nav class="nav-links" aria-label="Secciones">
       <a href="#casa">La vivienda</a>
       <a href="#galeria">Fotos</a>
@@ -237,7 +237,7 @@ def build(slug):
     <div class="side">
       <h2 class="h2">Ven a <em>conocerlo.</em></h2>
       <p class="lead">Déjanos tus datos y te llamamos para organizar la visita cuando mejor te venga.</p>
-      <div class="agent"><img src="img/logo.png" alt="" aria-hidden="true"><div><b>{E(ag["nombre"])}</b><span>Adrián Botiza Inmobiliaria</span></div></div>
+      <div class="agent"><img src="img/logo-ab.png" alt="" aria-hidden="true"><div><b>{E(ag["nombre"])}</b><span>Adrián Botiza Inmobiliaria</span></div></div>
       <div class="ghosts">
         <a class="ghost" href="tel:+34{tel}">Llamar · {E(ag["telefono"])}</a>
         <a class="ghost" href="https://wa.me/34{wa}?text={E(d["mensaje"])}">WhatsApp · {E(ag["whatsapp"])}</a>
@@ -266,7 +266,7 @@ def build(slug):
 
 <footer>
   <div class="wrap">
-    <img src="img/logo.png" alt="Adrián Botiza Inmobiliaria">
+    <img src="img/logo-ab.png" alt="Adrián Botiza Inmobiliaria">
     <span><a href="tel:+34{tel}">{E(ag["telefono"])}</a> · Ref. {E(ref)} · {E(d["pie"])}</span>
   </div>
 </footer>

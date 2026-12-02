@@ -10,7 +10,7 @@
   ],
   "headers": [
     {
-      "source": "/(.*)/img/(.*)",
+      "source": "/(.*)/img/(.*)\\.(jpg|mp4)",
       "headers": [
         {
           "key": "Cache-Control",
