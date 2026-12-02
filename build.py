@@ -146,7 +146,7 @@ def build(slug):
 
 <header class="nav">
   <div class="nav-in">
-    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo.png" alt="Adrián Botiza Inmobiliaria" width="291" height="289"></a>
+    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo.png" alt="Adrián Botiza Inmobiliaria" width="299" height="297"></a>
     <nav class="nav-links" aria-label="Secciones">
       <a href="#casa">La vivienda</a>
       <a href="#galeria">Fotos</a>
