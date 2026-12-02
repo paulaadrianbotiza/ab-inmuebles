@@ -121,7 +121,7 @@ h1,h2{{font-weight:400;margin:0}}
 
 header.nav{{position:sticky;top:0;z-index:40;background:rgba(251,248,244,.82);backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border-bottom:1px solid rgba(43,39,36,.08)}}
 .nav-in{{max-width:1280px;margin:0 auto;padding:8px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}}
-.nav-in img{{height:60px;width:auto;mix-blend-mode:multiply}}
+.nav-in img{{height:60px;width:auto}}
 .nav-links{{display:flex;flex-wrap:wrap;align-items:center;gap:28px;font-size:16px}}
 .nav-links a{{text-decoration:none}}
 .pill{{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:#fff!important;background:var(--red);border:0;border-radius:999px;font-weight:700;font-size:19px;min-height:48px;padding:10px 22px;cursor:pointer;transition:transform .3s ease,box-shadow .3s ease}}
@@ -224,7 +224,7 @@ header.nav{{position:sticky;top:0;z-index:40;background:rgba(251,248,244,.82);ba
 .contact .side{{flex:1 1 340px;display:flex;flex-direction:column;gap:22px}}
 .contact h2 em{{font-weight:300}}
 .agent{{display:flex;align-items:center;gap:16px;padding:18px;border-radius:22px;background:var(--bg)}}
-.agent img{{width:64px;height:64px;object-fit:contain;mix-blend-mode:multiply}}
+.agent img{{width:64px;height:64px;object-fit:contain}}
 .agent b{{font-weight:600;font-size:18px;display:block}}.agent span{{font-size:15px;color:var(--mut)}}
 .ghosts{{display:flex;flex-wrap:wrap;gap:10px}}
 .ghost{{text-decoration:none;color:var(--ink);border:1.5px solid var(--ink);padding:12px 20px;border-radius:999px;font-weight:500;min-height:48px;display:inline-flex;align-items:center;transition:background .3s ease,color .3s ease}}
@@ -247,7 +247,7 @@ form .pill[disabled]{{opacity:.6;cursor:wait}}
 
 footer{{border-top:1px solid #E8E0D5}}
 footer .wrap{{padding:32px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:15px;color:var(--mut)}}
-footer img{{height:56px;width:auto;mix-blend-mode:multiply}}
+footer img{{height:56px;width:auto}}
 
 .lb{{position:fixed;inset:0;z-index:60;background:rgba(28,24,21,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px}}
 .lb[hidden]{{display:none}}
@@ -272,7 +272,7 @@ footer img{{height:56px;width:auto;mix-blend-mode:multiply}}
 
 <header class="nav">
   <div class="nav-in">
-    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo.png" alt="Adrián Botiza Inmobiliaria" width="291" height="289"></a>
+    <a href="#inicio" aria-label="Adrián Botiza Inmobiliaria, inicio"><img src="img/logo.png" alt="Adrián Botiza Inmobiliaria" width="299" height="297"></a>
     <nav class="nav-links" aria-label="Secciones">
       <a href="#casa">La casa</a>
       <a href="#galeria">Fotos</a>
