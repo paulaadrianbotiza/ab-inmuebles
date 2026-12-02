@@ -23,9 +23,9 @@ photos = [
 ]
 
 story = [
-    ("01", "Un salón para reunirse", "El muro de piedra vista y las vigas de madera dan carácter al salón, y la estufa de leña lo convierte en el sitio donde acabar cada día de montaña.", ["Piedra vista", "Estufa de leña", "Vigas de madera"], "salon.jpg", "Salón con muro de piedra y estufa de leña"),
-    ("02", "Cinco dormitorios", "Un dormitorio principal con balcón, un cuarto de literas para los peques y habitaciones individuales: sitio de sobra para la familia y los amigos.", ["Dormitorio con balcón", "Literas", "Suelos de tarima"], "dorm-principal.jpg", "Dormitorio principal con vigas y balcón"),
-    ("03", "La buhardilla", "Bajo la cubierta de madera, con ventana al cielo, una estancia abierta que funciona como dormitorio y rincón de estar.", ["Techo de madera", "Ventana de tejado"], "buhardilla-2.jpg", "Buhardilla con techo de madera y ventana de tejado"),
+    ("01", "Salón-cocina para reunirse", "En la planta baja, salón y cocina comparten 33 m² junto al muro de piedra vista y bajo vigas de madera. La estufa de leña lo convierte en el sitio donde acabar cada día de montaña.", ["Piedra vista", "Estufa de leña", "Cocina equipada"], "salon.jpg", "Salón con muro de piedra y estufa de leña"),
+    ("02", "Cinco dormitorios", "Repartidos en dos plantas, cada una con su baño: un dormitorio con balcón, un cuarto de literas y habitaciones individuales. Hasta 9 personas duermen cómodas.", ["9 plazas", "Dormitorio con balcón", "Un baño por planta"], "dorm-principal.jpg", "Dormitorio principal con vigas y balcón"),
+    ("03", "La buhardilla", "Toda la última planta es un dormitorio de 25 m² bajo la cubierta de madera, con ventana al cielo y sitio para un rincón de estar.", ["25 m²", "Techo de madera", "Ventana de tejado"], "buhardilla-2.jpg", "Buhardilla con techo de madera y ventana de tejado"),
     ("04", "Terraza con vistas", "Para el café de la mañana o la cena de verano, con las montañas del valle y los tejados del pueblo como paisaje.", ["Terraza", "Vistas a la montaña"], "terraza.jpg", "Terraza con mesa de forja y vistas"),
 ]
 
@@ -39,13 +39,28 @@ places = [
 ]
 
 ficha = [
-    ("Tipo", "Casa de pueblo"), ("Superficie construida", "191 m²"), ("Dormitorios", "5"),
-    ("Baños", "2"), ("Año de construcción", "2009"), ("Estado", "Para entrar a vivir"),
-    ("Calefacción", "Radiadores + estufa de leña"), ("Exteriores", "Terraza y balcón"),
-    ("Garaje", "No"), ("Certificado energético", "En trámite"),
+    ("Tipo", "Casa de pueblo en esquina"), ("Superficie construida", "191 m²"), ("Superficie útil", "124 m²"),
+    ("Parcela", "53 m²"), ("Plantas", "4"), ("Dormitorios", "5"), ("Baños", "2"),
+    ("Construcción", "1735 · rehabilitada en 2009"), ("Estado", "Para entrar a vivir"),
+    ("Calefacción", "Gasóleo + estufa de leña"), ("Exteriores", "Terraza y balcón"),
+    ("Uso actual", "Vivienda de uso turístico"), ("Garaje", "No"), ("Certificado energético", "En trámite"),
 ]
 
-phrase = ("Una casa de pueblo hecha para quedarse: piedra vista, vigas de madera, la estufa de leña "
+plantas = [
+    ("Planta baja", "34 m²", "Salón-cocina de 33 m² con estufa de leña"),
+    ("Planta primera", "30 m²", "2 dormitorios, baño y terraza"),
+    ("Planta segunda", "30 m²", "2 dormitorios y baño"),
+    ("Bajo cubierta", "30 m²", "Dormitorio de 25 m² con ventana de tejado"),
+]
+
+negocio = [
+    ("Licencia definitiva", "Vivienda de uso turístico inscrita en el Registro de Turismo de Aragón."),
+    ("2 espigas · 9 plazas", "La licencia se transmite al comprador comunicando el cambio de titular al Registro de Turismo de Aragón."),
+    ("Amueblada y equipada", "Se vende con el mobiliario y el equipamiento, lista para seguir alquilando."),
+    ("En pleno Valle de Tena", "En el centro de Biescas, a 20 minutos de Panticosa y 25 de Formigal."),
+]
+
+phrase = ("Una casa de 1735 hecha para quedarse: piedra vista, vigas de madera, la estufa de leña "
           "encendida y las montañas del Valle de Tena asomando por el balcón.")
 
 FORM_EMAIL = "paula@adrianbotiza.es"
@@ -73,6 +88,9 @@ gallery = "\n".join(f'''<button type="button" class="g-card" data-open="{i}" ari
 
 places_html = "\n".join(f'''<li class="place" data-reveal style="--d:{i*70}ms"><span class="pn">{E(n)}</span><span class="pt">{E(t)}</span><span class="pk">{E(k)}</span></li>'''
                         for i, (n, t, k) in enumerate(places))
+plantas_html = "\n".join(f'''<li class="planta" data-reveal style="--d:{i*90}ms"><span class="lvl">0{i+1}</span><h3>{E(n)}</h3><p>{E(d)}</p><span class="m2">{E(m.split()[0])}<small>m² útiles</small></span></li>'''
+                         for i, (n, m, d) in enumerate(plantas))
+negocio_html = "\n".join(f'<li data-reveal style="--d:{i*90}ms"><b>{E(t)}</b><span>{E(d)}</span></li>' for i, (t, d) in enumerate(negocio))
 ficha_html = "\n".join(f'<div><dt>{E(k)}</dt><dd>{E(v)}</dd></div>' for k, v in ficha)
 photos_json = json.dumps([{"src": f"img/{s}", "label": l, "alt": a} for s, l, a in photos], ensure_ascii=False)
 
@@ -86,10 +104,10 @@ page = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Casa de pueblo en venta en Biescas (Valle de Tena) · Adrián Botiza Inmobiliaria</title>
-<meta name="description" content="Casa de pueblo en venta en Biescas, Valle de Tena: 191 m², 5 dormitorios, 2 baños, piedra vista, vigas de madera, estufa de leña y terraza con vistas. A 20 minutos de Panticosa y 25 de Formigal.">
+<meta name="description" content="Casa de pueblo de 1735 rehabilitada en venta en Biescas, Valle de Tena: 191 m², 5 dormitorios, 2 baños, 9 plazas y licencia de vivienda de uso turístico. A 20 minutos de Panticosa y 25 de Formigal.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Casa de pueblo en venta en Biescas · Valle de Tena">
-<meta property="og:description" content="191 m² · 5 dormitorios · 2 baños · Piedra, madera y Pirineo.">
+<meta property="og:description" content="191 m² · 5 dormitorios · 9 plazas · Licencia turística. Piedra, madera y Pirineo.">
 <meta property="og:image" content="img/og.jpg">
 <meta name="theme-color" content="#FBF8F4">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -148,6 +166,7 @@ header.nav{{position:sticky;top:0;z-index:40;background:rgba(251,248,244,.82);ba
 .fact dt{{font-size:15px;color:var(--mut)}}
 .fact dd{{margin:0;font-size:44px;letter-spacing:-.03em}}
 .fact dd small{{font-size:24px}}
+.fact .sub2{{font-size:15px;color:var(--mut);letter-spacing:0}}
 .fact.dark{{background:var(--ink);color:var(--bg)}}
 .fact.dark dt,.fact.dark .sub{{color:#D9CFC4;font-size:14px}}
 .fact.dark dd{{font-size:34px;line-height:1.15;letter-spacing:-.02em}}
@@ -199,6 +218,27 @@ header.nav{{position:sticky;top:0;z-index:40;background:rgba(251,248,244,.82);ba
 .tour-frame{{width:100%;overflow:hidden;background:var(--ink);box-shadow:0 40px 80px rgba(43,39,36,.22);transform:scale(calc(.86 + var(--p,1)*.14));border-radius:calc(48px - var(--p,1)*20px)}}
 .tour-frame video{{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}}
 
+.plantas{{padding:40px 24px 120px}}
+.plantas .wrap{{display:flex;flex-direction:column;gap:40px}}
+.plantas ol{{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}}
+.planta{{position:relative;background:#fff;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:10px;min-height:220px;box-shadow:0 1px 2px rgba(43,39,36,.04),0 12px 32px rgba(43,39,36,.06)}}
+.planta .lvl{{font-size:15px;color:var(--red);font-weight:600;letter-spacing:.08em}}
+.planta h3{{margin:0;font-weight:400;font-size:28px;letter-spacing:-.02em}}
+.planta .m2{{font-size:44px;letter-spacing:-.03em;margin-top:auto}}
+.planta .m2 small{{font-size:16px;color:var(--mut);letter-spacing:0;margin-left:6px}}
+.planta p{{margin:0;font-size:17px;line-height:1.5;color:var(--txt)}}
+.negocio{{padding:0 24px 140px}}
+.negocio .box{{max-width:1280px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:40px;padding:clamp(32px,5vw,80px);display:flex;flex-direction:column;gap:48px}}
+.negocio .head{{max-width:820px;display:flex;flex-direction:column;gap:18px}}
+.negocio .label{{font-size:15px;color:#D9CFC4;letter-spacing:.08em}}
+.negocio h2{{color:#fff}}
+.negocio .lead{{color:#E6DDD2}}
+.negocio ul{{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}}
+.negocio li{{border:1px solid rgba(251,248,244,.18);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:10px}}
+.negocio li b{{font-weight:500;font-size:22px;color:#fff}}
+.negocio li span{{font-size:16px;line-height:1.55;color:#D9CFC4}}
+.negocio .cta{{display:flex;flex-wrap:wrap;align-items:center;gap:20px}}
+.negocio .cta p{{margin:0;font-size:16px;color:#D9CFC4}}
 .ficha{{padding:0 24px 140px}}
 .ficha .box{{max-width:1280px;margin:0 auto;background:var(--sand);border-radius:40px;padding:clamp(32px,5vw,72px);display:flex;flex-wrap:wrap;gap:56px}}
 .ficha .intro{{flex:1 1 320px;display:flex;flex-direction:column;gap:16px}}
@@ -276,7 +316,8 @@ footer img{{height:56px;width:auto}}
     <nav class="nav-links" aria-label="Secciones">
       <a href="#casa">La casa</a>
       <a href="#galeria">Fotos</a>
-      <a href="#tour">Tour 3D</a>
+      <a href="#plantas">Plantas</a>
+      <a href="#negocio">Negocio</a>
       <a href="#ubicacion">Ubicación</a>
       <a class="pill" href="#contacto">Visitar</a>
     </nav>
@@ -294,16 +335,16 @@ footer img{{height:56px;width:auto}}
         <p>Una casa de pueblo con alma de montaña, lista para entrar a vivir.</p>
       </div>
     </div>
-    <div class="hero-after"><p>191 m² · 5 dormitorios · 2 baños · Precio a consultar</p></div>
+    <div class="hero-after"><p>191 m² · 5 dormitorios · 9 plazas · Licencia turística</p></div>
   </div>
 </section>
 
 <section class="facts" aria-label="Datos principales">
   <dl>
-    <div class="fact" data-reveal style="--d:0ms"><dt>Superficie</dt><dd>191 <small>m²</small></dd></div>
+    <div class="fact" data-reveal style="--d:0ms"><dt>Superficie</dt><dd>191 <small>m²</small></dd><dd class="sub2">124 m² útiles</dd></div>
     <div class="fact" data-reveal style="--d:90ms"><dt>Dormitorios</dt><dd>5</dd></div>
-    <div class="fact" data-reveal style="--d:180ms"><dt>Baños</dt><dd>2</dd></div>
-    <div class="fact" data-reveal style="--d:270ms"><dt>Año</dt><dd>2009</dd></div>
+    <div class="fact" data-reveal style="--d:180ms"><dt>Plazas</dt><dd>9</dd><dd class="sub2">2 baños</dd></div>
+    <div class="fact" data-reveal style="--d:270ms"><dt>Construida en</dt><dd>1735</dd><dd class="sub2">Rehabilitada en 2009</dd></div>
     <div class="fact dark" data-reveal style="--d:360ms"><dt>Precio</dt><dd>A consultar</dd><dd class="sub">Ref. {REF} · En exclusiva</dd></div>
   </dl>
 </section>
@@ -321,6 +362,20 @@ footer img{{height:56px;width:auto}}
     <div class="steps">
       {story_steps}
     </div>
+  </div>
+</section>
+
+<section id="plantas" class="plantas" aria-label="Distribución por plantas">
+  <div class="wrap">
+    <div data-reveal style="display:flex;flex-direction:column;gap:14px;max-width:760px">
+      <span class="eyebrow">DISTRIBUCIÓN</span>
+      <h2 class="h2">Cuatro plantas, una casa.</h2>
+      <p class="lead">Cada planta tiene su sitio: la vida en común abajo y el descanso arriba, con un baño en cada planta de dormitorios.</p>
+    </div>
+    <ol>
+      {plantas_html}
+    </ol>
+    <p class="note">Superficies útiles según planos de junio de 2026. Superficie útil total: 124 m².</p>
   </div>
 </section>
 
@@ -346,6 +401,23 @@ footer img{{height:56px;width:auto}}
     </div>
     <div class="tour-frame">
       <video src="img/tour.mp4" poster="img/tour-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo del recorrido 3D de la casa"></video>
+    </div>
+  </div>
+</section>
+
+<section id="negocio" class="negocio" aria-label="Negocio de alquiler turístico">
+  <div class="box" data-reveal>
+    <div class="head">
+      <span class="label">PARA INVERTIR</span>
+      <h2 class="h2">Una casa con negocio en marcha.</h2>
+      <p class="lead">Hoy funciona como vivienda de uso turístico con licencia y se vende junto con su actividad: puedes vivirla, alquilarla o las dos cosas.</p>
+    </div>
+    <ul>
+      {negocio_html}
+    </ul>
+    <div class="cta">
+      <a class="pill" href="#contacto" data-msg="Me interesa la casa de Biescas (Ref. {REF}) como inversión. ¿Podéis enviarme el dossier de rentabilidad?">Pedir dossier de rentabilidad</a>
+      <p>Te enviamos ingresos, gastos y condiciones de la venta del negocio.</p>
     </div>
   </div>
 </section>
@@ -489,6 +561,8 @@ footer img{{height:56px;width:auto}}
     else if (e.key === 'ArrowLeft') show(cur - 1);
     else if (e.key === 'ArrowRight') show(cur + 1);
   }});
+
+  document.querySelectorAll('[data-msg]').forEach(function(a){{ a.addEventListener('click', function(){{ var m = document.getElementById('f-msg'); if (m) m.value = a.getAttribute('data-msg'); }}); }});
 
   // Formulario (FormSubmit). Si el envío AJAX falla, se envía de forma clásica.
   var form = document.getElementById('form'), msg = document.getElementById('form-msg');
